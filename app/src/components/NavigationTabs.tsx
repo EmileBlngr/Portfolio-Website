@@ -103,7 +103,7 @@ const NavigationTabs = ({onLanguageChange}: NavigationTabsProps) => {
     };
     
     const openResume = () => {
-      window.open("./CV Emile Boulanger.pdf", "_blank");
+      window.open("./CV_Emile_Boulanger_2026.pdf", "_blank");
       setTabName("resumeTab");
     }
 
