@@ -11,11 +11,11 @@
     "lint": "oxlint"
   },
   "dependencies": {
-    "@emotion/react": "^11.11.3",
-    "@emotion/styled": "^11.11.0",
-    "@mui/icons-material": "^5.15.10",
-    "@mui/lab": "^5.0.0-alpha.166",
-    "@mui/material": "^5.15.10",
+    "@emotion/react": "^11",
+    "@emotion/styled": "^11",
+    "@mui/icons-material": "^9",
+    "@mui/lab": "9.0.0-beta.11",
+    "@mui/material": "^9",
     "react": "^19",
     "react-dom": "^19",
     "react-intl": "^6.6.2",

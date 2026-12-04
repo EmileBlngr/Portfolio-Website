@@ -53,7 +53,7 @@ const SkillCard = ({masterLevel, label, icon, tooltip}: SkillCardProps) => {
 
     return(
         <div>
-            <Tooltip TransitionComponent={Zoom} title={tooltip ? tooltip : label} placement="top">
+            <Tooltip slots={{ transition: Zoom }} title={tooltip ? tooltip : label} placement="top">
                 <CustomChip 
                     sx={{ ...skillCardStyle }} 
                     label={label} 
