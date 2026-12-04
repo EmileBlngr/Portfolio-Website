@@ -42,7 +42,7 @@ const ModalProject = ({open, setOpen, idProject}: ModalProjectProps) => {
       };
     
     //Empêche la sortie de la modal en cas de clic hors du cadre
-    const handleCloseModal = (event, reason) => {
+    const handleCloseModal = (_event: object, reason: string) => {
         if (reason !== 'backdropClick') {
           setOpen(false)
         }

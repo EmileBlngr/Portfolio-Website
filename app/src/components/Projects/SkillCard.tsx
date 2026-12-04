@@ -15,7 +15,7 @@ const CustomChip = styled(Chip)(({ theme }: { theme: Theme }) => ({
   
 
 const SkillCard = ({masterLevel, label, icon, tooltip}: SkillCardProps) => {
-    const cardBgColor = (masterLevel) => {
+    const cardBgColor = (masterLevel: number) => {
         switch (masterLevel) {
             case 0:
                 return "#1e3885"
@@ -28,7 +28,7 @@ const SkillCard = ({masterLevel, label, icon, tooltip}: SkillCardProps) => {
         }
     }
 
-    const cardTextColor = (masterLevel) => {
+    const cardTextColor = (masterLevel: number) => {
         switch (masterLevel) {
             case 0:
                 return "#FFFFFF"

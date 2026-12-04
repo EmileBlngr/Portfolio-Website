@@ -19,11 +19,11 @@ const AppBox = styled(Box)(() => ({
 
 function App() {
   const [locale, setLocale] = useState('fr'); // state for current locale
-  const handleLanguageChange = (selectedLocale) => {
+  const handleLanguageChange = (selectedLocale: string) => {
     setLocale(selectedLocale);
   };
 
-  const messages = translations[locale];
+  const messages = translations[locale as keyof typeof translations];
   const location = useLocation();
 
   useEffect(() => {
@@ -32,7 +32,7 @@ function App() {
   }, [location]);
 
   // Fonction pour obtenir le nom de la route en fonction du chemin
-  const getRouteName = (path) => {
+  const getRouteName = (path: string) => {
     switch (path) {
       case '/about':
         return 'Emile Boulanger - About';
