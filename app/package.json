@@ -18,7 +18,7 @@
     "@mui/material": "^9",
     "react": "^19",
     "react-dom": "^19",
-    "react-intl": "^6.6.2",
+    "react-intl": "^12",
     "react-router": "^8"
   },
   "devDependencies": {

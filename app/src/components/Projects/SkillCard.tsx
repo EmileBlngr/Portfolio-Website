@@ -4,9 +4,9 @@ import { styled, Theme, Tooltip, Zoom } from "@mui/material";
 
 interface SkillCardProps {
     masterLevel: number;
-    label: string | JSX.Element;
-    icon?: JSX.Element;
-    tooltip?: string | JSX.Element;
+    label: string | React.JSX.Element;
+    icon?: React.JSX.Element;
+    tooltip?: string | React.JSX.Element;
 }
 
 const CustomChip = styled(Chip)(({ theme }: { theme: Theme }) => ({
