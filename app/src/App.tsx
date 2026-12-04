@@ -1,4 +1,4 @@
-import { Route, Routes, useLocation} from 'react-router-dom';
+import { Route, Routes, useLocation} from 'react-router';
 //Language manager
 import { IntlProvider } from 'react-intl';
 import translations from "./lang/translations.ts";

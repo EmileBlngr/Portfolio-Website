@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import Tabs from '@mui/material/Tabs';
 import Tab from '@mui/material/Tab';
 import { FormattedMessage, useIntl } from 'react-intl';
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import ButtonGroup from '@mui/material/ButtonGroup';
 import Button from '@mui/material/Button';
 import Drawer from '@mui/material/Drawer';
