@@ -37,6 +37,17 @@ const fr: IContent = {
         linkedin: "LinkedIn",
         contact: "Me contacter",
     },
+    approach: {
+        subtitle: "Les étapes d'un projet sur lesquelles je peux intervenir, du besoin au pilotage.",
+        seenAt: "Vu chez",
+        activities: {
+            need: "Recueil et formalisation du besoin, rédaction de cahiers des charges.",
+            scoping: "Définition des objectifs et des indicateurs de suivi, analyse des risques, planification.",
+            design: "Découpage technique, architecture logicielle, modélisation UML, maquettes Figma, prototypage.",
+            development: "Développement fullstack : API .NET C#, React, Vue.js, React Native, authentification Entra ID, preuve de concept.",
+            steering: "Suivi en Agile Scrum, concertation avec les parties prenantes, adaptation aux imprévus.",
+        },
+    },
     phases: {
         need: "Besoin",
         scoping: "Cadrage",

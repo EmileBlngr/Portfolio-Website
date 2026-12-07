@@ -37,6 +37,17 @@ const en: IContent = {
         linkedin: "LinkedIn",
         contact: "Contact me",
     },
+    approach: {
+        subtitle: "The project stages I can work on, from requirements to steering.",
+        seenAt: "Seen at",
+        activities: {
+            need: "Gathering and formalizing requirements, writing specification documents.",
+            scoping: "Defining objectives and monitoring indicators, risk analysis, planning.",
+            design: "Technical breakdown, software architecture, UML modeling, Figma mockups, prototyping.",
+            development: "Fullstack development: .NET C# APIs, React, Vue.js, React Native, Entra ID authentication, proof of concept.",
+            steering: "Agile Scrum follow-up, coordination with stakeholders, adapting to the unexpected.",
+        },
+    },
     phases: {
         need: "Requirements",
         scoping: "Scoping",

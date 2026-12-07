@@ -45,6 +45,11 @@ export interface IContent {
         linkedin: string;
         contact: string;
     };
+    approach: {
+        subtitle: string;
+        seenAt: string;
+        activities: Record<PhaseId, string>;
+    };
     phases: Record<PhaseId, string>;
     missions: Record<MissionId, IMissionText>;
     skills: Record<SkillId, string>;
