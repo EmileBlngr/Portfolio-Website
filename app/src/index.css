@@ -6,6 +6,11 @@
     src: url('./assets/fonts/manrope-latin-wght-normal.woff2') format('woff2-variations');
 }
 
+/* Laisse la place de l'en-tête fixe quand on arrive sur une ancre */
+section {
+    scroll-margin-top: 64px;
+}
+
 @media (prefers-reduced-motion: no-preference) {
     html {
         scroll-behavior: smooth;

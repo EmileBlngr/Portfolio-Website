@@ -16,12 +16,26 @@ const en: IContent = {
         projects: "Other projects",
         contact: "Contact",
     },
+    navigation: {
+        approach: "Approach",
+        evolution: "Evolution",
+        missions: "Missions",
+        skills: "Skills",
+        education: "Education",
+        contact: "Contact",
+    },
+    menu: {
+        open: "Open menu",
+        close: "Close menu",
+    },
     hero: {
         title: "Software engineer",
         subtitle: "Development, design & project management",
         pitch: "As a graduate software engineer, I am comfortable across the whole project, from requirements gathering to development: scoping, design and delivery.",
-        availability: "Available for a permanent position or a consulting assignment from January 2027.",
+        availability: "Available for a permanent position or a consulting assignment from January 2027",
         resume: "Download my resume",
+        linkedin: "LinkedIn",
+        contact: "Contact me",
     },
     phases: {
         need: "Requirements",

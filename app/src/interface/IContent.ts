@@ -3,6 +3,9 @@ import type { SkillId } from "./ISkill.ts";
 
 export type SectionId = 'home' | 'approach' | 'evolution' | 'missions' | 'skills' | 'education' | 'projects' | 'contact';
 
+// Sections proposées dans le menu de l'en-tête
+export type NavigationId = Exclude<SectionId, 'home' | 'projects'>;
+
 interface IEducationItem {
     title: string;
     school: string;
@@ -28,12 +31,19 @@ export interface IContent {
     };
     languageSwitch: string;
     sections: Record<SectionId, string>;
+    navigation: Record<NavigationId, string>;
+    menu: {
+        open: string;
+        close: string;
+    };
     hero: {
         title: string;
         subtitle: string;
         pitch: string;
         availability: string;
         resume: string;
+        linkedin: string;
+        contact: string;
     };
     phases: Record<PhaseId, string>;
     missions: Record<MissionId, IMissionText>;

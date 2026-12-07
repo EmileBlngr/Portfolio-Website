@@ -16,12 +16,26 @@ const fr: IContent = {
         projects: "Autres projets",
         contact: "Contact",
     },
+    navigation: {
+        approach: "Approche",
+        evolution: "Évolution",
+        missions: "Missions",
+        skills: "Compétences",
+        education: "Parcours",
+        contact: "Contact",
+    },
+    menu: {
+        open: "Ouvrir le menu",
+        close: "Fermer le menu",
+    },
     hero: {
         title: "Ingénieur logiciel",
         subtitle: "Développement, conception & pilotage de projets",
         pitch: "Ingénieur logiciel diplômé, je suis à l'aise sur l'ensemble d'un projet, du recueil du besoin jusqu'au développement : cadrage, conception et réalisation.",
-        availability: "Disponible en CDI ou en mission de consultant dès janvier 2027.",
+        availability: "Disponible en CDI ou en mission de consultant dès janvier 2027",
         resume: "Télécharger mon CV",
+        linkedin: "LinkedIn",
+        contact: "Me contacter",
     },
     phases: {
         need: "Besoin",
