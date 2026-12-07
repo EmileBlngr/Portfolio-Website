@@ -1,95 +1,55 @@
-import { createTheme } from "@mui/material";
+import { createTheme, responsiveFontSizes } from "@mui/material";
 
-export const darkgray = 'darkgray';
+declare module '@mui/material/styles' {
+    interface TypeBackground {
+        surface: string;
+    }
+}
 
 const theme = createTheme({
     palette: {
-      primary: {
-        main: '#1e3885',
-        contrastText: '#6e8ade',
-        dark : '#000000'
-      },
-      secondary: {
-        main: 'rgba(255, 255, 255)',
-      },
+        primary: {
+            main: '#1e3885',
+            light: '#e8edf9',
+        },
+        text: {
+            primary: '#141a2b',
+            secondary: '#4b5470',
+        },
+        background: {
+            default: '#ffffff',
+            paper: '#ffffff',
+            surface: '#f5f7fb',
+        },
+        divider: '#e3e8f2',
     },
     typography: {
-      fontFamily: '"Rethink Sans", sans-serif',
-      fontSize: 14,
-      h1: {
-          fontSize: '1.4rem',
-          fontWeight: 700
+        fontFamily: '"Manrope", sans-serif',
+        h1: {
+            fontSize: '3rem',
+            fontWeight: 800,
+            letterSpacing: '-0.02em',
         },
         h2: {
-          fontSize: '1.2rem',
-          fontWeight: 700
+            fontSize: '2rem',
+            fontWeight: 800,
+            letterSpacing: '-0.01em',
         },
         h3: {
-          fontSize: '1.05rem',
-          fontWeight: 'normal'
+            fontSize: '1.25rem',
+            fontWeight: 700,
+        },
+        body1: {
+            lineHeight: 1.6,
+        },
+        button: {
+            textTransform: 'none',
+            fontWeight: 600,
         },
     },
-    components: {
-        MuiTypography: {
-            styleOverrides: {
-                root: {
-                '&[component="a"]': {
-                    textDecoration: 'none',
-                    fontFamily: '"Rethink Sans", sans-serif',
-                },
-                },
-            },
-        },
-        MuiTab: {
-          styleOverrides: {
-            root: {
-              color: darkgray,
-            }
-          }
-        },
-        MuiDrawer: {
-          styleOverrides: {
-            paper: {
-              boxShadow: '0px 0px 100px black',
-            },
-          },
-        },
+    shape: {
+        borderRadius: 6,
     },
-    shadows: [
-      'none',
-      '0px 1px 3px black, 0px 1px 1px black, 0px 2px 1px black',
-      '0px 3px 6px black',
-      '0px 4px 8px black',
-      '0px 6px 10px black',
-      '0px 8px 12px black',
-      '0px 10px 14px black',
-      '0px 12px 16px black',
-      '0px 14px 18px black',
-      '0px 16px 20px black',
-      '0px 18px 22px black',
-      '0px 20px 24px black',
-      '0px 22px 26px black',
-      '0px 24px 28px black',
-      '0px 26px 30px black',
-      '0px 28px 32px black',
-      '0px 30px 34px black',
-      '0px 32px 36px black',
-      '0px 34px 38px black',
-      '0px 36px 40px black',
-      '0px 38px 42px black',
-      '0px 40px 44px black',
-      '0px 42px 46px black',
-      '0px 44px 48px black',
-      '0px 46px 50px black'
-    ],
-    breakpoints: {
-      values: {
-        xs: 450,
-        sm: 600,
-        md: 960,
-        lg: 1250,
-        xl: 1536
-      }
-    }
-  });
-export default theme;
+});
+
+export default responsiveFontSizes(theme);
