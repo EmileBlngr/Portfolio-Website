@@ -24,6 +24,7 @@ const Portrait = styled(Box)(({ theme }) => ({
     backgroundColor: theme.palette.primary.light,
     '& img': {
         width: '125%',
+        height: 'auto',
         flexShrink: 0,
     },
     // Au-dessus du nom sur mobile, à droite du texte sur ordinateur
@@ -77,7 +78,7 @@ const Hero = () => {
             }}
         >
             <Portrait>
-                <img src={photoEmile} alt="" />
+                <img src={photoEmile} alt="" width={650} height={452} />
             </Portrait>
             <Box sx={{ maxWidth: 640 }}>
                 <Eyebrow>{content.hero.title}</Eyebrow>

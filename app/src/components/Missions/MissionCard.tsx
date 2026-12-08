@@ -15,6 +15,10 @@ const Card = styled('article')(({ theme }) => ({
     '&:hover, &:focus-within': {
         borderColor: theme.palette.primary.main,
     },
+    '&:has(a:focus-visible)': {
+        outline: `2px solid ${theme.palette.primary.main}`,
+        outlineOffset: 2,
+    },
 }));
 
 // Le lien du titre couvre toute la carte pour la rendre cliquable

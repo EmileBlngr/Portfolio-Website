@@ -1,1 +1,1 @@
-export {default as photoEmile}  from './img/photoEmile.png';
+export {default as photoEmile}  from './img/photoEmile.webp';

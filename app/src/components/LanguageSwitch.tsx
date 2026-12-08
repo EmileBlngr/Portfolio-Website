@@ -4,17 +4,18 @@ import { useLanguage } from "../lang/LanguageContext.ts";
 const LanguageSwitch = () => {
     const { language, setLanguage, content } = useLanguage();
     const nextLanguage = language === 'fr' ? 'en' : 'fr';
+    const code = nextLanguage.toUpperCase();
 
     return (
         <Button
             variant="outlined"
             size="small"
             onClick={() => setLanguage(nextLanguage)}
-            aria-label={content.languageSwitch}
-            lang={nextLanguage}
+            // Le nom accessible commence par le texte visible, pour la commande vocale
+            aria-label={`${code}, ${content.languageSwitch}`}
             sx={{ minWidth: 0, px: 1.25, fontWeight: 700, borderColor: 'divider' }}
         >
-            {nextLanguage.toUpperCase()}
+            {code}
         </Button>
     );
 };
