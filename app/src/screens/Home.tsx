@@ -4,8 +4,9 @@ import type { SectionId } from "../interface/IContent.ts";
 import Header from "../components/Header.tsx";
 import Hero from "../components/Sections/Hero.tsx";
 import Approach from "../components/Sections/Approach.tsx";
+import Experience from "../components/Sections/Experience.tsx";
 
-const sectionIds: SectionId[] = ['evolution', 'missions', 'skills', 'education', 'projects', 'contact'];
+const sectionIds: SectionId[] = ['skills', 'education', 'projects', 'contact'];
 
 const Home = () => {
     const { content } = useLanguage();
@@ -19,6 +20,9 @@ const Home = () => {
                 </section>
                 <Box component="section" id="approach" sx={{ py: { xs: 6, md: 9 } }}>
                     <Approach />
+                </Box>
+                <Box component="section" id="missions" sx={{ py: { xs: 6, md: 9 } }}>
+                    <Experience />
                 </Box>
                 {sectionIds.map(id => (
                     <Box component="section" id={id} key={id} sx={{ py: 6 }}>

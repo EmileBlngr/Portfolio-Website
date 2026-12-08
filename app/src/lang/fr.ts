@@ -9,8 +9,7 @@ const fr: IContent = {
     sections: {
         home: "Accueil",
         approach: "Mon approche",
-        evolution: "Mon évolution",
-        missions: "Missions",
+        missions: "Expériences",
         skills: "Compétences",
         education: "Parcours",
         projects: "Autres projets",
@@ -18,8 +17,7 @@ const fr: IContent = {
     },
     navigation: {
         approach: "Approche",
-        evolution: "Évolution",
-        missions: "Missions",
+        missions: "Expériences",
         skills: "Compétences",
         education: "Parcours",
         contact: "Contact",
@@ -36,6 +34,20 @@ const fr: IContent = {
         resume: "Télécharger mon CV",
         linkedin: "LinkedIn",
         contact: "Me contacter",
+    },
+    experienceSection: {
+        subtitle: "Quatre stages en entreprise, de 2023 à 2026.",
+        readCaseStudy: "Lire l'étude de cas",
+        close: "Fermer l'étude de cas",
+        headings: {
+            context: "Contexte",
+            role: "Mon rôle",
+            steps: "Démarche",
+            decisions: "Décisions",
+            results: "Résultat et impact",
+            skills: "Compétences",
+            technologies: "Technologies",
+        },
     },
     approach: {
         subtitle: "Les étapes d'un projet sur lesquelles je peux intervenir, du besoin au pilotage.",
@@ -71,7 +83,6 @@ const fr: IContent = {
             ],
             decisions: [],
             results: ["Temps de recherche de documents réduit de 50 %"],
-            learnings: [],
         },
         careline: {
             title: "Stage Développeur Fullstack",
@@ -89,7 +100,6 @@ const fr: IContent = {
             ],
             decisions: [],
             results: [],
-            learnings: [],
         },
         watsoft: {
             title: "Stage Développeur C# .NET",
@@ -106,7 +116,6 @@ const fr: IContent = {
             ],
             decisions: [],
             results: [],
-            learnings: [],
         },
         cgi: {
             title: "Stage Concepteur Numérique Responsable",
@@ -116,7 +125,6 @@ const fr: IContent = {
             steps: [],
             decisions: [],
             results: [],
-            learnings: [],
         },
     },
     skills: {

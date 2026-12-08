@@ -6,7 +6,7 @@ import { useLanguage } from "../lang/LanguageContext.ts";
 import type { NavigationId } from "../interface/IContent.ts";
 import LanguageSwitch from "./LanguageSwitch.tsx";
 
-const navigationIds: NavigationId[] = ['approach', 'evolution', 'missions', 'skills', 'education', 'contact'];
+const navigationIds: NavigationId[] = ['approach', 'missions', 'skills', 'education', 'contact'];
 
 const HeaderBox = styled('header')(({ theme }) => ({
     position: 'sticky',

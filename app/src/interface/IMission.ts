@@ -25,5 +25,4 @@ export interface IMissionText {
     steps: string[];
     decisions: string[];
     results: string[];
-    learnings: string[];
 }

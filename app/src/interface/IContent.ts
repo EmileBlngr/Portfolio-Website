@@ -1,7 +1,7 @@
 import type { IMissionText, MissionId, PhaseId } from "./IMission.ts";
 import type { SkillId } from "./ISkill.ts";
 
-export type SectionId = 'home' | 'approach' | 'evolution' | 'missions' | 'skills' | 'education' | 'projects' | 'contact';
+export type SectionId = 'home' | 'approach' | 'missions' | 'skills' | 'education' | 'projects' | 'contact';
 
 // Sections proposées dans le menu de l'en-tête
 export type NavigationId = Exclude<SectionId, 'home' | 'projects'>;
@@ -44,6 +44,20 @@ export interface IContent {
         resume: string;
         linkedin: string;
         contact: string;
+    };
+    experienceSection: {
+        subtitle: string;
+        readCaseStudy: string;
+        close: string;
+        headings: {
+            context: string;
+            role: string;
+            steps: string;
+            decisions: string;
+            results: string;
+            skills: string;
+            technologies: string;
+        };
     };
     approach: {
         subtitle: string;

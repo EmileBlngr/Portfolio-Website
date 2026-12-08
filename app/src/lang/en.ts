@@ -9,8 +9,7 @@ const en: IContent = {
     sections: {
         home: "Home",
         approach: "My approach",
-        evolution: "My evolution",
-        missions: "Missions",
+        missions: "Experience",
         skills: "Skills",
         education: "Education",
         projects: "Other projects",
@@ -18,8 +17,7 @@ const en: IContent = {
     },
     navigation: {
         approach: "Approach",
-        evolution: "Evolution",
-        missions: "Missions",
+        missions: "Experience",
         skills: "Skills",
         education: "Education",
         contact: "Contact",
@@ -36,6 +34,20 @@ const en: IContent = {
         resume: "Download my resume",
         linkedin: "LinkedIn",
         contact: "Contact me",
+    },
+    experienceSection: {
+        subtitle: "Four internships, from 2023 to 2026.",
+        readCaseStudy: "Read the case study",
+        close: "Close the case study",
+        headings: {
+            context: "Context",
+            role: "My role",
+            steps: "Approach",
+            decisions: "Decisions",
+            results: "Results and impact",
+            skills: "Skills",
+            technologies: "Technologies",
+        },
     },
     approach: {
         subtitle: "The project stages I can work on, from requirements to steering.",
@@ -71,7 +83,6 @@ const en: IContent = {
             ],
             decisions: [],
             results: ["Document search time reduced by 50%"],
-            learnings: [],
         },
         careline: {
             title: "Fullstack Developer Internship",
@@ -89,7 +100,6 @@ const en: IContent = {
             ],
             decisions: [],
             results: [],
-            learnings: [],
         },
         watsoft: {
             title: "C# .NET Developer Internship",
@@ -106,7 +116,6 @@ const en: IContent = {
             ],
             decisions: [],
             results: [],
-            learnings: [],
         },
         cgi: {
             title: "Digital Designer Internship",
@@ -116,7 +125,6 @@ const en: IContent = {
             steps: [],
             decisions: [],
             results: [],
-            learnings: [],
         },
     },
     skills: {
