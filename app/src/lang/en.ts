@@ -43,6 +43,13 @@ const en: IContent = {
             technologies: "Technologies",
         },
     },
+    educationSection: {
+        subtitle: "Engineering degree, a semester in Montreal and fluent English.",
+        languages: {
+            highlight: "TOEIC 950",
+            caption: "C1 level English",
+        },
+    },
     experienceSection: {
         subtitle: "Four internships, from 2023 to 2026.",
         readCaseStudy: "Read the case study",
@@ -184,30 +191,20 @@ const en: IContent = {
     ],
     education: [
         {
+            highlight: "Engineer",
+            caption: "Graduated in 2026",
             title: "Computer Engineering Degree",
             school: "CESI Engineering School, Bordeaux",
             dates: "2021 - 2026",
             details: ["Problem-based learning, group projects"],
         },
         {
+            highlight: "Montreal",
+            caption: "Semester abroad in 2025",
             title: "Academic semester in Software Engineering",
-            school: "École de Technologie Supérieure (ETS), Montreal",
+            school: "École de Technologie Supérieure (ETS)",
             dates: "2025",
             details: ["Software architectures, user interface design, advanced algorithms"],
-        },
-        {
-            title: "Scientific Baccalaureate, with Highest Honors",
-            school: "Val-de-Garonne High School, Marmande",
-            dates: "2018 - 2021",
-            details: ["Specialties: Mathematics, Computer Science and Engineering Science"],
-        },
-    ],
-    experience: [
-        {
-            title: "Cellar Employee",
-            school: "Caves de Rauzan, Rauzan",
-            dates: "08/2022",
-            details: ["Cleaning and maintenance, various cellar work and Crémant harvest"],
         },
     ],
     languages: [

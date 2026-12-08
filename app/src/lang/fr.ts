@@ -43,6 +43,13 @@ const fr: IContent = {
             technologies: "Technologies",
         },
     },
+    educationSection: {
+        subtitle: "Formation d'ingénieur, semestre à Montréal et anglais courant.",
+        languages: {
+            highlight: "TOEIC 950",
+            caption: "Anglais niveau C1",
+        },
+    },
     experienceSection: {
         subtitle: "Quatre stages en entreprise, de 2023 à 2026.",
         readCaseStudy: "Lire l'étude de cas",
@@ -184,30 +191,20 @@ const fr: IContent = {
     ],
     education: [
         {
+            highlight: "Ingénieur",
+            caption: "Diplômé en 2026",
             title: "Diplôme d'Ingénieur Informatique",
             school: "CESI École d'Ingénieurs, Bordeaux",
             dates: "2021 - 2026",
             details: ["Pédagogie par problèmes, projets de groupe"],
         },
         {
+            highlight: "Montréal",
+            caption: "Semestre à l'étranger en 2025",
             title: "Semestre académique en génie logiciel",
-            school: "École de Technologie Supérieure (ETS), Montréal",
+            school: "École de Technologie Supérieure (ETS)",
             dates: "2025",
             details: ["Architectures logicielles, conception d'interfaces utilisateur, algorithmique avancée"],
-        },
-        {
-            title: "Baccalauréat scientifique, mention Très Bien",
-            school: "Lycée Val-de-Garonne, Marmande",
-            dates: "2018 - 2021",
-            details: ["Spécialités : mathématiques, informatique et sciences de l'ingénieur"],
-        },
-    ],
-    experience: [
-        {
-            title: "Employé de chai",
-            school: "Caves de Rauzan, Rauzan",
-            dates: "08/2022",
-            details: ["Nettoyage et maintenance, divers travaux de chai et vendanges de Crémant"],
         },
     ],
     languages: [

@@ -7,6 +7,8 @@ export type SectionId = 'home' | 'approach' | 'missions' | 'skills' | 'education
 export type NavigationId = Exclude<SectionId, 'home' | 'projects'>;
 
 interface IEducationItem {
+    highlight: string;
+    caption: string;
     title: string;
     school: string;
     dates: string;
@@ -49,6 +51,13 @@ export interface IContent {
         subtitle: string;
         categories: Record<SkillCategoryId, string>;
     };
+    educationSection: {
+        subtitle: string;
+        languages: {
+            highlight: string;
+            caption: string;
+        };
+    };
     experienceSection: {
         subtitle: string;
         readCaseStudy: string;
@@ -73,7 +82,6 @@ export interface IContent {
     skills: Record<SkillId, string>;
     softSkills: string[];
     education: IEducationItem[];
-    experience: IEducationItem[];
     languages: ILanguageItem[];
     projects: IProjectItem[];
 }
