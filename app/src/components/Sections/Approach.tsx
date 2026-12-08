@@ -10,9 +10,8 @@ const PhaseRow = styled('article')(({ theme }) => ({
     display: 'grid',
     gap: theme.spacing(1),
     padding: theme.spacing(2.5, 0),
-    borderTop: `1px solid ${theme.palette.divider}`,
-    '&:last-of-type': {
-        borderBottom: `1px solid ${theme.palette.divider}`,
+    '& + &': {
+        borderTop: `1px solid ${theme.palette.divider}`,
     },
     [theme.breakpoints.up('md')]: {
         gridTemplateColumns: '180px 1fr 300px',

@@ -35,6 +35,15 @@ const fr: IContent = {
         linkedin: "LinkedIn",
         contact: "Me contacter",
     },
+    contactSection: {
+        lead: "Un poste, une mission ou une question : écrivez-moi ou appelez-moi.",
+        location: "Région bordelaise",
+        email: "E-mail",
+        phone: "Téléphone",
+        linkedin: "LinkedIn",
+        github: "GitHub",
+        backToTop: "Retour en haut",
+    },
     skillsSection: {
         subtitle: "Mes compétences et technologies principales.",
         categories: {

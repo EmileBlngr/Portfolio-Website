@@ -35,6 +35,15 @@ const en: IContent = {
         linkedin: "LinkedIn",
         contact: "Contact me",
     },
+    contactSection: {
+        lead: "A position, an assignment or a question: email or call me.",
+        location: "Bordeaux area",
+        email: "Email",
+        phone: "Phone",
+        linkedin: "LinkedIn",
+        github: "GitHub",
+        backToTop: "Back to top",
+    },
     skillsSection: {
         subtitle: "My main skills and technologies.",
         categories: {

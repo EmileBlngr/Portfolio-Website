@@ -47,6 +47,15 @@ export interface IContent {
         linkedin: string;
         contact: string;
     };
+    contactSection: {
+        lead: string;
+        location: string;
+        email: string;
+        phone: string;
+        linkedin: string;
+        github: string;
+        backToTop: string;
+    };
     skillsSection: {
         subtitle: string;
         categories: Record<SkillCategoryId, string>;

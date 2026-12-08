@@ -8,8 +8,17 @@ const ProjectRow = styled('div')(({ theme }) => ({
     gap: theme.spacing(0.25, 2),
     padding: theme.spacing(1.75, 0),
     borderTop: `1px solid ${theme.palette.divider}`,
+    '&:first-of-type': {
+        borderTop: 'none',
+    },
     [theme.breakpoints.up('sm')]: {
         gridTemplateColumns: '200px 1fr',
+    },
+    // Sur deux colonnes, la première ligne de chaque colonne n'a pas de séparateur
+    [theme.breakpoints.up('md')]: {
+        '&:nth-of-type(2)': {
+            borderTop: 'none',
+        },
     },
 }));
 
