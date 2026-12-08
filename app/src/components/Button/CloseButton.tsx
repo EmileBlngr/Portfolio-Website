@@ -8,13 +8,12 @@ interface CloseButtonProps extends Omit<IconButtonProps, 'onClick'> {
 
 const StyledIconButton = styled(IconButton)(({ theme }) => ({
   position: 'absolute',
-  right: theme.spacing(1),
-  top: theme.spacing(1),
-  color: theme.palette.secondary.main,
-  backgroundColor: theme.palette.primary.main,
+  right: theme.spacing(2),
+  top: theme.spacing(2),
+  color: theme.palette.text.primary,
+  backgroundColor: theme.palette.background.surface,
   '&:hover': {
-    backgroundColor: theme.palette.primary.main,
-    opacity: '0.7'
+    backgroundColor: theme.palette.divider,
   }
 }));
 
@@ -23,7 +22,6 @@ const CloseButton: React.FC<CloseButtonProps> = ({ onClick, ...props }) => {
     <StyledIconButton
       aria-label="close"
       onClick={onClick}
-      sx={{}}
       size="small"
       {...props}
     >
