@@ -35,6 +35,14 @@ const en: IContent = {
         linkedin: "LinkedIn",
         contact: "Contact me",
     },
+    skillsSection: {
+        subtitle: "My main skills and technologies.",
+        categories: {
+            project: "Project management",
+            design: "Design",
+            technologies: "Technologies",
+        },
+    },
     experienceSection: {
         subtitle: "Four internships, from 2023 to 2026.",
         readCaseStudy: "Read the case study",

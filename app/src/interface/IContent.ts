@@ -1,5 +1,5 @@
 import type { IMissionText, MissionId, PhaseId } from "./IMission.ts";
-import type { SkillId } from "./ISkill.ts";
+import type { SkillCategoryId, SkillId } from "./ISkill.ts";
 
 export type SectionId = 'home' | 'approach' | 'missions' | 'skills' | 'education' | 'projects' | 'contact';
 
@@ -44,6 +44,10 @@ export interface IContent {
         resume: string;
         linkedin: string;
         contact: string;
+    };
+    skillsSection: {
+        subtitle: string;
+        categories: Record<SkillCategoryId, string>;
     };
     experienceSection: {
         subtitle: string;

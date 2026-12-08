@@ -9,6 +9,8 @@ export type SkillId =
     | 'sqlServer' | 'mysql' | 'mongodb' | 'github' | 'gitlab'
     | 'stakeholders' | 'scrum' | 'vCycle' | 'azureDevOps' | 'jira' | 'trello';
 
+export type SkillCategoryId = 'project' | 'design' | 'technologies';
+
 export interface ISkill {
     id: SkillId;
     phase: PhaseId;

@@ -35,6 +35,14 @@ const fr: IContent = {
         linkedin: "LinkedIn",
         contact: "Me contacter",
     },
+    skillsSection: {
+        subtitle: "Mes compétences et technologies principales.",
+        categories: {
+            project: "Gestion de projet",
+            design: "Conception",
+            technologies: "Technologies",
+        },
+    },
     experienceSection: {
         subtitle: "Quatre stages en entreprise, de 2023 à 2026.",
         readCaseStudy: "Lire l'étude de cas",
