@@ -25,6 +25,5 @@ export interface IMissionText {
     context: string;
     role: string;
     steps: string[];
-    decisions: string[];
     results: string[];
 }

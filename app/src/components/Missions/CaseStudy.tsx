@@ -87,11 +87,6 @@ const CaseStudy = ({mission, open, onClose}: CaseStudyProps) => {
                         <List as="ol">{text.steps.map(step => <li key={step}>{step}</li>)}</List>
                     </CaseStudyPart>
                 )}
-                {text.decisions.length > 0 && (
-                    <CaseStudyPart title={headings.decisions}>
-                        <List>{text.decisions.map(decision => <li key={decision}>{decision}</li>)}</List>
-                    </CaseStudyPart>
-                )}
                 {text.results.length > 0 && (
                     <CaseStudyPart title={headings.results}>
                         <List>{text.results.map(result => <li key={result}>{result}</li>)}</List>

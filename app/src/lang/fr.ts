@@ -71,7 +71,6 @@ const fr: IContent = {
             context: "Contexte",
             role: "Mon rôle",
             steps: "Démarche",
-            decisions: "Décisions",
             results: "Résultat et impact",
             skills: "Compétences",
             technologies: "Technologies",
@@ -110,7 +109,6 @@ const fr: IContent = {
                 "Concertation avec diverses parties prenantes",
                 "Développement d'une preuve de concept en pré-production",
             ],
-            decisions: [],
             results: ["Temps de recherche de documents réduit de 50 %"],
         },
         careline: {
@@ -128,7 +126,6 @@ const fr: IContent = {
                 "Mise en place d'une authentification sécurisée via Entra ID (ancien Azure AD)",
                 "Développement des features",
             ],
-            decisions: [],
             results: [
                 "100 % des tickets liés aux effets de bord supprimés, grâce à un back-office indépendant de la plateforme principale",
                 "Temps de test en recette réduit de 30 minutes",
@@ -149,7 +146,6 @@ const fr: IContent = {
                 "Développement Frontend (Vue.js avec le framework Quasar)",
                 "Développement Backend (.NET C#, avec une architecture hexagonale)",
             ],
-            decisions: [],
             results: [
                 "Plus d'une heure de productivité gagnée chaque semaine par les développeurs",
                 "Nouvelle fonctionnalité critique de l'ERP déployée en production",
@@ -162,7 +158,6 @@ const fr: IContent = {
             context: "CGI est une entreprise de services du numérique (ESN) internationale. Le stage visait à développer en interne une compétence React Native, à travers deux applications mobiles internes.",
             role: "Intégré à une équipe de développeurs suivant la méthodologie Agile Scrum, j'ai participé à la création de deux applications mobiles internes en React Native. J'ai contribué à la conception des maquettes de l'application (UI design), à la réflexion sur la logique métier, puis au développement de la partie frontend sous la responsabilité d'un Tech Lead.",
             steps: [],
-            decisions: [],
             results: [
                 "Publication d'un rapport d'audit sur un outil de numérique responsable, qui mesure la performance des pages web",
             ],

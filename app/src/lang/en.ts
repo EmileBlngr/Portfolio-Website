@@ -71,7 +71,6 @@ const en: IContent = {
             context: "Context",
             role: "My role",
             steps: "Approach",
-            decisions: "Decisions",
             results: "Results and impact",
             skills: "Skills",
             technologies: "Technologies",
@@ -110,7 +109,6 @@ const en: IContent = {
                 "Coordination with various stakeholders",
                 "Developing a pre-production Proof of Concept",
             ],
-            decisions: [],
             results: ["Document search time reduced by 50%"],
         },
         careline: {
@@ -128,7 +126,6 @@ const en: IContent = {
                 "Setting up secure authentication via Entra ID (formerly Azure AD)",
                 "Developing features",
             ],
-            decisions: [],
             results: [
                 "100% of side-effect tickets eliminated, thanks to a back office independent from the main platform",
                 "Acceptance testing time reduced by 30 minutes",
@@ -149,7 +146,6 @@ const en: IContent = {
                 "Frontend Development (Vue.js with Quasar framework)",
                 "Backend Development (.NET C#, using hexagonal architecture)",
             ],
-            decisions: [],
             results: [
                 "Over an hour of productivity saved every week for developers",
                 "New critical ERP feature deployed to production",
@@ -162,7 +158,6 @@ const en: IContent = {
             context: "CGI is a global IT services and consulting company. The internship aimed to build React Native skills in-house, through two internal mobile apps.",
             role: "As part of a development team following the Agile Scrum methodology, I contributed to the creation of two internal mobile applications using React Native. I participated in designing the application mockups (UI design), brainstorming on business logic, and frontend development under the guidance of a Tech Lead.",
             steps: [],
-            decisions: [],
             results: [
                 "Published an audit report on a sustainable IT tool that measures web page performance",
             ],

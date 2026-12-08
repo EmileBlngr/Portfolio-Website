@@ -79,7 +79,6 @@ export interface IContent {
             context: string;
             role: string;
             steps: string;
-            decisions: string;
             results: string;
             skills: string;
             technologies: string;
