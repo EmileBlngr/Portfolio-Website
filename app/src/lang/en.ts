@@ -43,6 +43,10 @@ const en: IContent = {
             technologies: "Technologies",
         },
     },
+    projectsSection: {
+        subtitle: "A few personal and academic projects, among others.",
+        github: "See more projects on GitHub",
+    },
     educationSection: {
         subtitle: "Engineering degree, a semester in Montreal and fluent English.",
         languages: {
@@ -214,18 +218,11 @@ const en: IContent = {
     ],
     projects: [
         { title: "Entrepreneurial project", description: "Market study, financial forecast, funding and pitch to a jury." },
-        { title: "GeoGames", description: "My largest project to date, a full website of geographical and cultural games." },
-        { title: "CozyHomes", description: "Frontend part of a housing rental website in React.js." },
+        { title: "Wealth Manager", description: "Personal software to manage my finances." },
+        { title: "GeoGames", description: "Full website of geographical and cultural games." },
         { title: "EasySave", description: ".NET C# backup software with a WPF interface." },
-        { title: "Portfolio Website", description: "This website! Developed in React.js." },
+        { title: "CESI-STAGES.FR", description: "Internship search website for CESI students." },
         { title: ".NET Database Manager", description: "SQL Server database management software." },
-        { title: "CESI-STAGES.FR", description: "Internship search website designed for CESI students." },
-        { title: "IT administration", description: "Redesign of the Abstergo company information system." },
-        { title: "Database Design", description: "Designing the MySQL database for a travel agency." },
-        { title: "CESINOVA V1 rocketship", description: "Creation of a mini-rocket for the ArianeGroup competition." },
-        { title: "Funkytown Project", description: "Designing the network architecture of a fictional company." },
-        { title: "Worldwide Weather Watcher Project", description: "Creation of a miniature weather station on an Arduino board." },
-        { title: "Other GitHub Projects", description: "My GitHub repository contains other small projects." },
     ],
 };
 

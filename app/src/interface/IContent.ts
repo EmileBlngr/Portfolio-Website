@@ -51,6 +51,10 @@ export interface IContent {
         subtitle: string;
         categories: Record<SkillCategoryId, string>;
     };
+    projectsSection: {
+        subtitle: string;
+        github: string;
+    };
     educationSection: {
         subtitle: string;
         languages: {

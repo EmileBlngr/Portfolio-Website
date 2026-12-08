@@ -43,6 +43,10 @@ const fr: IContent = {
             technologies: "Technologies",
         },
     },
+    projectsSection: {
+        subtitle: "Quelques projets personnels et de formation, parmi d'autres.",
+        github: "Voir plus de projets sur GitHub",
+    },
     educationSection: {
         subtitle: "Formation d'ingénieur, semestre à Montréal et anglais courant.",
         languages: {
@@ -214,18 +218,11 @@ const fr: IContent = {
     ],
     projects: [
         { title: "Projet entrepreneurial", description: "Étude de marché, prévision comptable, financement et présentation à un jury." },
-        { title: "GeoGames", description: "Mon plus grand projet à ce jour, site web complet de jeux géographiques et culturels." },
-        { title: "CozyHomes", description: "Partie Frontend d'un site Web de location de logements en React.js." },
+        { title: "Wealth Manager", description: "Logiciel personnel de gestion de mes finances." },
+        { title: "GeoGames", description: "Site web complet de jeux géographiques et culturels." },
         { title: "EasySave", description: "Logiciel de sauvegarde .NET C# avec une interface WPF." },
-        { title: "Site Web Portfolio", description: "Ce site internet ! Développé en React.js." },
-        { title: "Gestionnaire de BDD .NET", description: "Logiciel de gestion d'une base de données SQLServer." },
-        { title: "CESI-STAGES.FR", description: "Site Web de recherche de stage à destination des étudiants de CESI." },
-        { title: "Administration d'un SI", description: "Refonte du système d'information de l'entreprise Abstergo." },
-        { title: "Conception BDD", description: "Conception de la base de donnée MySql d'une agence de voyage." },
-        { title: "Fusée CESINOVA V1", description: "Création d'une mini-fusée pour le concours ArianeGroup." },
-        { title: "Projet Funkytown", description: "Conception de l'architecture réseau d'une entreprise fictive." },
-        { title: "Projet Worldwide Weather Watcher", description: "Création d'une station météorologique miniature sur une carte Arduino." },
-        { title: "Autres projets Github", description: "Mon dépôt Github contient d'autres petits projets." },
+        { title: "CESI-STAGES.FR", description: "Site web de recherche de stage pour les étudiants du CESI." },
+        { title: "Gestionnaire de BDD .NET", description: "Logiciel de gestion d'une base de données SQL Server." },
     ],
 };
 
