@@ -1,0 +1,9 @@
+{
+  "framework": "vite",
+  "buildCommand": "yarn build",
+  "outputDirectory": "build",
+  "redirects": [
+    { "source": "/CV Emile Boulanger.pdf", "destination": "/CV_Emile_Boulanger_2026.pdf", "permanent": true },
+    { "source": "/CV%20Emile%20Boulanger.pdf", "destination": "/CV_Emile_Boulanger_2026.pdf", "permanent": true }
+  ]
+}
