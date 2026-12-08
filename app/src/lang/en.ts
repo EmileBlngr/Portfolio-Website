@@ -65,8 +65,8 @@ const en: IContent = {
     },
     experienceSection: {
         subtitle: "Four internships, from 2023 to 2026.",
-        readCaseStudy: "Read the case study",
-        close: "Close the case study",
+        seeDetails: "See details",
+        close: "Close details",
         headings: {
             context: "Context",
             role: "My role",
@@ -84,8 +84,8 @@ const en: IContent = {
             need: "Gathering and formalizing requirements, writing specification documents.",
             scoping: "Defining objectives and monitoring indicators, risk analysis, planning.",
             design: "Technical breakdown, software architecture, UML modeling, Figma mockups, prototyping.",
-            development: "Fullstack development: .NET C# APIs, React, Vue.js, React Native, Entra ID authentication, proof of concept.",
-            steering: "Agile Scrum follow-up, coordination with stakeholders, adapting to the unexpected.",
+            development: "Fullstack development: APIs, web and mobile interfaces, authentication and production deployment.",
+            steering: "Progress tracking, coordination with stakeholders, adapting to the unexpected.",
         },
     },
     phases: {
@@ -98,9 +98,10 @@ const en: IContent = {
     missions: {
         docaposte: {
             title: "Software Engineering Internship",
-            summary: "Redesign of a module of a medical software, between project management and technical work.",
+            summary: "Redesign of an internal product documentation chain, from requirements to implementation.",
+            highlight: "Document search time reduced by 50%",
             context: "Docaposte Santé is a major player in the medical software industry in France.",
-            role: "Integrated within a multidisciplinary team, I worked on a broad scope combining project management and technical tasks.",
+            role: "Within a multidisciplinary team, I led the complete redesign of an internal chain related to the documentation of certain products: from analysing a need that still had to be detailed to fully implementing the solution I designed, combining project management and technical work.",
             steps: [
                 "Defining project objectives, KPIs, organization, and planning",
                 "Setting up monitoring indicators and conducting risk analysis",
@@ -115,6 +116,7 @@ const en: IContent = {
         careline: {
             title: "Fullstack Developer Internship",
             summary: "Independent migration of a software module to make it standalone.",
+            highlight: "100% of side-effect tickets eliminated",
             context: "Careline Solutions is a startup offering a multi-parameter telemonitoring platform for patients with heart failure.",
             role: "I joined as a Fullstack Developer Intern, working according to the Agile Scrum methodology with a V-model development cycle. I contributed to the development of new features, and my main mission was to migrate a significant module of the software to make it independent from the rest.",
             steps: [
@@ -127,12 +129,17 @@ const en: IContent = {
                 "Developing features",
             ],
             decisions: [],
-            results: [],
+            results: [
+                "100% of side-effect tickets eliminated, thanks to a back office independent from the main platform",
+                "Acceptance testing time reduced by 30 minutes",
+                "Full migration and redesign of the back office",
+            ],
         },
         watsoft: {
             title: "C# .NET Developer Internship",
             summary: "Independent redesign of a critical ERP feature.",
-            context: "",
+            highlight: "+1 hour of productivity per week for developers",
+            context: "Watsoft Distribution distributes software solutions for IT professionals: service providers, IT consulting firms, value-added resellers (VARs) and managed service providers (MSPs).",
             role: "As a fullstack developer intern at Watsoft, I was involved in all aspects of software development. Working within a small team, I participated in maintenance tasks (TMA) in an Agile environment. My main mission (3 months) involved the complete overhaul of a critical ERP feature, which I designed independently.",
             steps: [
                 "Requirement analysis",
@@ -143,16 +150,22 @@ const en: IContent = {
                 "Backend Development (.NET C#, using hexagonal architecture)",
             ],
             decisions: [],
-            results: [],
+            results: [
+                "Over an hour of productivity saved every week for developers",
+                "New critical ERP feature deployed to production",
+            ],
         },
         cgi: {
             title: "Digital Designer Internship",
             summary: "Creation of two internal mobile applications in Agile Scrum.",
-            context: "",
+            highlight: "Published an audit report on sustainable IT",
+            context: "CGI is a global IT services and consulting company. The internship aimed to build React Native skills in-house, through two internal mobile apps.",
             role: "As part of a development team following the Agile Scrum methodology, I contributed to the creation of two internal mobile applications using React Native. I participated in designing the application mockups (UI design), brainstorming on business logic, and frontend development under the guidance of a Tech Lead.",
             steps: [],
             decisions: [],
-            results: [],
+            results: [
+                "Published an audit report on a sustainable IT tool that measures web page performance",
+            ],
         },
     },
     skills: {

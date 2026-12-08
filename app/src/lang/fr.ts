@@ -65,8 +65,8 @@ const fr: IContent = {
     },
     experienceSection: {
         subtitle: "Quatre stages en entreprise, de 2023 à 2026.",
-        readCaseStudy: "Lire l'étude de cas",
-        close: "Fermer l'étude de cas",
+        seeDetails: "Voir le détail",
+        close: "Fermer le détail",
         headings: {
             context: "Contexte",
             role: "Mon rôle",
@@ -84,8 +84,8 @@ const fr: IContent = {
             need: "Recueil et formalisation du besoin, rédaction de cahiers des charges.",
             scoping: "Définition des objectifs et des indicateurs de suivi, analyse des risques, planification.",
             design: "Découpage technique, architecture logicielle, modélisation UML, maquettes Figma, prototypage.",
-            development: "Développement fullstack : API .NET C#, React, Vue.js, React Native, authentification Entra ID, preuve de concept.",
-            steering: "Suivi en Agile Scrum, concertation avec les parties prenantes, adaptation aux imprévus.",
+            development: "Développement fullstack : API, interfaces web et mobiles, authentification et mise en production.",
+            steering: "Suivi de l'avancement, concertation avec les parties prenantes, adaptation aux imprévus.",
         },
     },
     phases: {
@@ -98,9 +98,10 @@ const fr: IContent = {
     missions: {
         docaposte: {
             title: "Stage Ingénieur Logiciel",
-            summary: "Refonte d'un module d'un logiciel médical, entre gestion de projet et technique.",
+            summary: "Refonte d'une chaîne interne de documentation produit, du besoin à la mise en œuvre.",
+            highlight: "Temps de recherche de documents réduit de 50 %",
             context: "Docaposte Santé est un acteur majeur de l'édition de logiciels médicaux en France.",
-            role: "Intégré à une équipe pluridisciplinaire, je suis intervenu sur un large périmètre mêlant gestion de projet et travaux techniques.",
+            role: "Intégré à une équipe pluridisciplinaire, j'ai mené la refonte complète d'une chaîne interne liée à la documentation de certains produits : de l'analyse d'un besoin encore à détailler jusqu'à la mise en œuvre complète de la solution que j'ai conçue, en mêlant gestion de projet et travaux techniques.",
             steps: [
                 "Définition des objectifs, KPIs, organisation et planification du projet",
                 "Mise en place d'indicateurs de suivi et analyse des risques",
@@ -115,6 +116,7 @@ const fr: IContent = {
         careline: {
             title: "Stage Développeur Fullstack",
             summary: "Migration en autonomie d'un bloc du logiciel pour le rendre indépendant.",
+            highlight: "100 % des tickets liés aux effets de bord supprimés",
             context: "Careline Solutions est une startup proposant une plateforme de télésurveillance multiparamétrique des patients atteints d'insuffisance cardiaque.",
             role: "J'ai été intégré en tant que stagiaire développeur Fullstack, fonctionnant selon la méthode Agile Scrum, avec un cycle de développement en V. J'ai œuvré au développement de nouvelles fonctionnalités, et ma principale mission consistait en la migration d'un bloc important du logiciel afin de le rendre indépendant du reste.",
             steps: [
@@ -127,12 +129,17 @@ const fr: IContent = {
                 "Développement des features",
             ],
             decisions: [],
-            results: [],
+            results: [
+                "100 % des tickets liés aux effets de bord supprimés, grâce à un back-office indépendant de la plateforme principale",
+                "Temps de test en recette réduit de 30 minutes",
+                "Migration et refonte complète du back-office",
+            ],
         },
         watsoft: {
             title: "Stage Développeur C# .NET",
             summary: "Refonte en autonomie d'une fonctionnalité critique de l'ERP.",
-            context: "",
+            highlight: "+1 h de productivité par semaine pour les développeurs",
+            context: "Watsoft Distribution distribue des solutions logicielles destinées aux professionnels de l'informatique : prestataires de services, ESN, revendeurs (VAR) et infogéreurs (MSP).",
             role: "En tant que stagiaire développeur fullstack chez Watsoft, j'ai été impliqué dans tous les aspects du développement logiciel. Travaillant au sein d'une petite équipe, j'ai participé aux tâches de maintenance (TMA) dans un environnement Agile. Ma principale mission (3 mois) concernait la refonte complète d'une fonctionnalité critique de l'ERP, que j'ai conçue de manière autonome.",
             steps: [
                 "Expression du besoin",
@@ -143,16 +150,22 @@ const fr: IContent = {
                 "Développement Backend (.NET C#, avec une architecture hexagonale)",
             ],
             decisions: [],
-            results: [],
+            results: [
+                "Plus d'une heure de productivité gagnée chaque semaine par les développeurs",
+                "Nouvelle fonctionnalité critique de l'ERP déployée en production",
+            ],
         },
         cgi: {
             title: "Stage Concepteur Numérique Responsable",
             summary: "Création de deux applications mobiles internes en Agile Scrum.",
-            context: "",
+            highlight: "Publication d'un rapport d'audit en numérique responsable",
+            context: "CGI est une entreprise de services du numérique (ESN) internationale. Le stage visait à développer en interne une compétence React Native, à travers deux applications mobiles internes.",
             role: "Intégré à une équipe de développeurs suivant la méthodologie Agile Scrum, j'ai participé à la création de deux applications mobiles internes en React Native. J'ai contribué à la conception des maquettes de l'application (UI design), à la réflexion sur la logique métier, puis au développement de la partie frontend sous la responsabilité d'un Tech Lead.",
             steps: [],
             decisions: [],
-            results: [],
+            results: [
+                "Publication d'un rapport d'audit sur un outil de numérique responsable, qui mesure la performance des pages web",
+            ],
         },
     },
     skills: {

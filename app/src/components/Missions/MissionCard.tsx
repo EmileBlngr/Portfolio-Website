@@ -60,14 +60,14 @@ const MissionCard = ({mission}: MissionCardProps) => {
                 {text.title}
             </Typography>
             <Typography sx={{ mb: 1.5 }}>{text.summary}</Typography>
-            {text.results.length > 0 && <Result>{text.results[0]}</Result>}
+            {text.highlight && <Result>{text.highlight}</Result>}
             {mission.technologies.length > 0 && (
                 <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 0.75, mb: 2 }}>
                     {mission.technologies.map(technology => <Tag key={technology} label={technology} />)}
                 </Box>
             )}
             <Typography aria-hidden="true" sx={{ mt: 'auto', fontSize: '0.9rem', fontWeight: 700, color: 'primary.main' }}>
-                {content.experienceSection.readCaseStudy} →
+                {content.experienceSection.seeDetails} →
             </Typography>
         </Card>
     );

@@ -73,7 +73,7 @@ export interface IContent {
     };
     experienceSection: {
         subtitle: string;
-        readCaseStudy: string;
+        seeDetails: string;
         close: string;
         headings: {
             context: string;

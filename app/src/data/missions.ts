@@ -10,7 +10,7 @@ const missions: IMission[] = [
         end: '07/2026',
         depth: 'full',
         phases: { need: null, scoping: null, design: null, development: null, steering: null },
-        technologies: [],
+        technologies: ['PHP', 'MVC', 'MySQL', 'JavaScript'],
     },
     {
         id: 'careline',

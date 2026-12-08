@@ -20,6 +20,8 @@ export interface IMission {
 export interface IMissionText {
     title: string;
     summary: string;
+    // Résultat clé affiché sur la carte, vide si aucun résultat n'est publiable
+    highlight: string;
     context: string;
     role: string;
     steps: string[];
