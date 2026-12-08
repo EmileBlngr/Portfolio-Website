@@ -3,11 +3,10 @@ import type { MissionId, PhaseId } from "./IMission.ts";
 export type SkillId =
     | 'needsGathering' | 'specifications'
     | 'objectivesKpis' | 'riskAnalysis' | 'planning'
-    | 'mockups' | 'uml' | 'architecture' | 'hexagonalArchitecture' | 'mvc' | 'mvvm' | 'prototyping'
-    | 'proofOfConcept' | 'vue' | 'react' | 'typescript' | 'reactNative' | 'javascript' | 'htmlCss' | 'wpfWinForms'
-    | 'dotnet' | 'nodejs' | 'php' | 'cpp' | 'python' | 'java' | 'c' | 'entraId'
-    | 'sqlServer' | 'mysql' | 'mongodb' | 'github' | 'gitlab'
-    | 'stakeholders' | 'scrum' | 'vCycle' | 'azureDevOps' | 'jira' | 'trello';
+    | 'mockups' | 'uml' | 'architecture' | 'hexagonalArchitecture' | 'prototyping'
+    | 'proofOfConcept' | 'vue' | 'react' | 'typescript' | 'reactNative' | 'javascript'
+    | 'dotnet' | 'nodejs' | 'php' | 'entraId' | 'sqlServer' | 'mongodb'
+    | 'stakeholders' | 'scrum' | 'vCycle' | 'azureDevOps' | 'jira';
 
 export type SkillCategoryId = 'project' | 'design' | 'technologies';
 
