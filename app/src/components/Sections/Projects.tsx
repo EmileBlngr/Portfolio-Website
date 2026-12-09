@@ -1,4 +1,11 @@
 import { Box, Link, styled, Typography } from "@mui/material";
+import type { SvgIconComponent } from "@mui/icons-material";
+import LightbulbOutlinedIcon from '@mui/icons-material/LightbulbOutlined';
+import SavingsOutlinedIcon from '@mui/icons-material/SavingsOutlined';
+import PublicOutlinedIcon from '@mui/icons-material/PublicOutlined';
+import BackupOutlinedIcon from '@mui/icons-material/BackupOutlined';
+import WorkOutlineOutlinedIcon from '@mui/icons-material/WorkOutlineOutlined';
+import StorageOutlinedIcon from '@mui/icons-material/StorageOutlined';
 import { useLanguage } from "../../lang/LanguageContext.ts";
 import contact from "../../data/contact.ts";
 import SectionTitle from "../SectionTitle.tsx";
@@ -22,6 +29,16 @@ const ProjectRow = styled('div')(({ theme }) => ({
     },
 }));
 
+// Dans le même ordre que les projets des fichiers de langue
+const projectIcons: SvgIconComponent[] = [
+    LightbulbOutlinedIcon,
+    SavingsOutlinedIcon,
+    PublicOutlinedIcon,
+    BackupOutlinedIcon,
+    WorkOutlineOutlinedIcon,
+    StorageOutlinedIcon,
+];
+
 const Projects = () => {
     const { content } = useLanguage();
 
@@ -29,12 +46,18 @@ const Projects = () => {
         <>
             <SectionTitle title={content.sections.projects} subtitle={content.projectsSection.subtitle} />
             <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', md: '1fr 1fr' }, columnGap: 6 }}>
-                {content.projects.map(project => (
-                    <ProjectRow key={project.title}>
-                        <Typography sx={{ fontWeight: 700 }}>{project.title}</Typography>
-                        <Typography sx={{ color: 'text.secondary' }}>{project.description}</Typography>
-                    </ProjectRow>
-                ))}
+                {content.projects.map((project, index) => {
+                    const Icon = projectIcons[index];
+                    return (
+                        <ProjectRow key={project.title}>
+                            <Typography sx={{ display: 'flex', alignItems: 'center', gap: 1, fontWeight: 700 }}>
+                                <Icon sx={{ fontSize: 20, color: 'primary.main' }} />
+                                {project.title}
+                            </Typography>
+                            <Typography sx={{ color: 'text.secondary' }}>{project.description}</Typography>
+                        </ProjectRow>
+                    );
+                })}
             </Box>
             <Link href={contact.github} target="_blank" rel="noopener" underline="hover" sx={{ display: 'inline-block', mt: 2.5, fontWeight: 700 }}>
                 {content.projectsSection.github} →

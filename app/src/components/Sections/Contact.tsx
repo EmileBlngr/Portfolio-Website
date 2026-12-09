@@ -1,5 +1,6 @@
 import { Box, Button, Link, styled, Typography } from "@mui/material";
 import { useLanguage } from "../../lang/LanguageContext.ts";
+import LocationOnOutlinedIcon from '@mui/icons-material/LocationOnOutlined';
 import contact from "../../data/contact.ts";
 
 const ContactBox = styled('div')(({ theme }) => ({
@@ -84,7 +85,7 @@ const Contact = () => {
                 <Typography sx={{ fontSize: '1.1rem', opacity: 0.9, mb: 3 }}>{text.lead}</Typography>
                 <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1 }}>
                     <Availability>{content.hero.availability}</Availability>
-                    <Badge>{text.location}</Badge>
+                    <Badge><LocationOnOutlinedIcon sx={{ fontSize: 18 }} />{text.location}</Badge>
                 </Box>
             </div>
             <div>

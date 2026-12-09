@@ -3,7 +3,7 @@ import type { IContent } from "../interface/IContent.ts";
 const fr: IContent = {
     meta: {
         title: "Emile Boulanger, ingénieur logiciel",
-        description: "Ingénieur logiciel diplômé du CESI, du recueil du besoin à la livraison. Disponible en CDI ou en mission de consultant dès janvier 2027.",
+        description: "Ingénieur logiciel diplômé du CESI, du recueil du besoin à la livraison. Disponible en CDI ou en mission de consultant.",
     },
     languageSwitch: "Changer de langue",
     sections: {
@@ -30,7 +30,7 @@ const fr: IContent = {
         title: "Ingénieur logiciel",
         subtitle: "Développement, conception & pilotage de projets",
         pitch: "Ingénieur logiciel diplômé, je suis à l'aise sur l'ensemble d'un projet, du recueil du besoin jusqu'au développement : cadrage, conception et réalisation.",
-        availability: "Disponible en CDI ou en mission de consultant dès janvier 2027",
+        availability: "Disponible en CDI ou en mission de consultant",
         resume: "Télécharger mon CV",
         linkedin: "LinkedIn",
         contact: "Me contacter",
@@ -57,7 +57,6 @@ const fr: IContent = {
         github: "Voir plus de projets sur GitHub",
     },
     educationSection: {
-        subtitle: "Formation d'ingénieur, semestre à Montréal et anglais courant.",
         languages: {
             highlight: "TOEIC 950",
             caption: "Anglais niveau C1",
@@ -187,6 +186,7 @@ const fr: IContent = {
         sqlServer: "SQL Server",
         mongodb: "MongoDB",
         stakeholders: "Parties prenantes",
+        presentation: "Présentation orale",
         scrum: "Agile Scrum",
         vCycle: "Cycle en V",
         azureDevOps: "Azure DevOps",
