@@ -3,7 +3,7 @@ import type { IContent } from "../interface/IContent.ts";
 const en: IContent = {
     meta: {
         title: "Emile Boulanger, software engineer",
-        description: "Software engineer and CESI graduate, from requirements gathering to delivery. Available for a permanent position or a consulting assignment from January 2027.",
+        description: "Software engineer and CESI graduate, from requirements gathering to delivery. Available for a permanent position or a consulting assignment.",
     },
     languageSwitch: "Change language",
     sections: {
@@ -30,7 +30,7 @@ const en: IContent = {
         title: "Software engineer",
         subtitle: "Development, design & project management",
         pitch: "As a graduate software engineer, I am comfortable across the whole project lifecycle, from requirements gathering to development: scoping, design and delivery.",
-        availability: "Available for a permanent position or a consulting assignment from January 2027",
+        availability: "Available for a permanent position or a consulting assignment",
         resume: "Download my resume",
         linkedin: "LinkedIn",
         contact: "Contact me",
@@ -57,7 +57,6 @@ const en: IContent = {
         github: "See more projects on GitHub",
     },
     educationSection: {
-        subtitle: "Engineering degree, a semester in Montreal and fluent English.",
         languages: {
             highlight: "TOEIC 950",
             caption: "C1 level English",
@@ -187,6 +186,7 @@ const en: IContent = {
         sqlServer: "SQL Server",
         mongodb: "MongoDB",
         stakeholders: "Stakeholders",
+        presentation: "Oral presentation",
         scrum: "Agile Scrum",
         vCycle: "V-model",
         azureDevOps: "Azure DevOps",

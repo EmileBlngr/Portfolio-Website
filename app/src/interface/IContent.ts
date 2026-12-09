@@ -65,7 +65,6 @@ export interface IContent {
         github: string;
     };
     educationSection: {
-        subtitle: string;
         languages: {
             highlight: string;
             caption: string;

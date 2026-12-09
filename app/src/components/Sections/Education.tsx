@@ -57,7 +57,7 @@ const Education = () => {
 
     return (
         <>
-            <SectionTitle title={content.sections.education} subtitle={content.educationSection.subtitle} />
+            <SectionTitle title={content.sections.education} />
             <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', md: 'repeat(3, 1fr)' }, gap: 2 }}>
                 {content.education.map(item => (
                     <EducationColumn key={item.title} highlight={item.highlight} caption={item.caption}>

@@ -6,7 +6,7 @@ export type SkillId =
     | 'mockups' | 'uml' | 'architecture' | 'hexagonalArchitecture' | 'prototyping'
     | 'proofOfConcept' | 'vue' | 'react' | 'typescript' | 'reactNative' | 'javascript'
     | 'dotnet' | 'nodejs' | 'php' | 'entraId' | 'sqlServer' | 'mongodb'
-    | 'stakeholders' | 'scrum' | 'vCycle' | 'azureDevOps' | 'jira';
+    | 'stakeholders' | 'presentation' | 'scrum' | 'vCycle' | 'azureDevOps' | 'jira';
 
 export type SkillCategoryId = 'project' | 'design' | 'technologies';
 

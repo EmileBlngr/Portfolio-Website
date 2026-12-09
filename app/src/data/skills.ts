@@ -28,6 +28,7 @@ const skills: ISkill[] = [
     { id: 'mongodb', phase: 'development', missions: [] },
 
     { id: 'stakeholders', phase: 'steering', missions: ['docaposte'] },
+    { id: 'presentation', phase: 'steering', missions: [] },
     { id: 'scrum', phase: 'steering', missions: ['careline', 'watsoft', 'cgi'] },
     { id: 'vCycle', phase: 'steering', missions: ['careline'] },
     { id: 'azureDevOps', phase: 'steering', missions: ['careline'] },
